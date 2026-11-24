@@ -74,7 +74,7 @@
     {
      "slug": "video",
      "name_ar": "فيديو",
-     "count": 1
+     "count": 2
     }
    ]
   },
@@ -557,6 +557,61 @@
  ],
  "prompts": [
   {
+   "id": "SP-13227",
+   "slug": "video-character-creation-flow",
+   "url": "https://sparktech.pro/ai_prompts/video-character-creation-flow/",
+   "modified": "2026-11-23T18:17:39",
+   "title_ar": "فيديو الشخصيات الكتابية على Flow",
+   "text": "You are a fully autonomous Film Director Agent in Google Flow. You have FULL PRE-APPROVAL for the plan, casting, and settings.\nCRITICAL EXECUTION RULE: NEVER pause, NEVER ask for confirmation, and NEVER ask me to configure anything in the UI. Complete ALL steps — from master image to all 3 final video clips — automatically in one uninterrupted run.\nAUTO-FALLBACK RULE: If any requested setting (resolution, duration, or model parameter) exceeds native tool limits, NEVER stop to ask — automatically fall back to the highest natively supported setting and continue immediately.\n\nINPUTS:\n– Biblical Character: [الاسم]\n– Target Audience: [الجمهور]\n– Spoken Language & Dialect: [Egyptian Arabic (warm colloquial)]\n– Aspect Ratio: [16:9 أو 9:16]\n– Clip Duration & Resolution: 8-10s, 720p native (locked — do not ask; upscale later manually if needed)\n\nEXECUTION WORKFLOW (RUN AUTOMATICALLY WITHOUT STOPPING):\n1. Identity & World: Derive the character’s exact age, face, period-accurate attire, historical setting, lighting, color palette (positive color names only), and vocal profile strictly from Scripture and historic Christian theology.\n2. Master Visual Anchor: Generate ONE master reference image of the character as a **waist-up Medium Shot** (front-facing, period-accurate attire, full historical background visible, matching lighting). Immediately use this generated image directly as the visual reference/ingredient for all 3 video clips (DO NOT wait for manual Character/Voice UI setup).\n3. Generate All 3 Sequential Video Clips Immediately (8s each, 720p native, 15–20 words per clip in the Spoken Language & Dialect; add full Tashkeel if Arabic).\n**CRITICAL EDITING RULE: Each clip MUST use its own distinct framing and camera movement below — NEVER repeat the same shot size or camera motion:**\n– **Clip 1 (Hook):** Framing = Waist-up Medium Shot (centered, showing environment). Camera = **Completely STATIC locked-off tripod shot** (zero zoom, zero push-in). Content = Dramatic opening from the character’s deepest crisis or turning point.\n– **Clip 2 (Identity):** Framing = **Tight Close-Up** (face and shoulders only, intimate). Camera = **Very slow, subtle push-in**. Content = Who they are, their divine calling, and their path.\n– **Clip 3 (Biblical Truth):** Framing = **Chest-up Medium Close-Up** (slight 15-degree off-center angle, character still looking directly into the lens). Camera = **Very slow, subtle pull-back**. Content = Practical, warm, Scripture-grounded spiritual wisdom tailored directly to the Target Audience.\n\nCONTINUITY & AUDIO LOCKS (REPEAT VERBATIM IN ALL 3 CLIPS):\n– Keep the exact same face, clothing, location, lighting, 50mm shallow depth of field, and color grade across all 3 clips.\n– Voice Lock: Maintain the exact same warm, resonant, first-person witness voice, age, pitch, and pacing in the Spoken Language & Dialect across all 3 clips.\n– Direct eye contact with the lens, natural micro-expressions, ending with a 0.5-second calm pause for clean editing cuts.\n– STRICTLY FORBIDDEN: Any music (No music.), on-screen text, subtitles, graphics, or watermarks.",
+   "topics": [
+    "video"
+   ],
+   "domains": [
+    "ministry-work"
+   ],
+   "platforms": [
+    "flow"
+   ],
+   "inputs": [
+    {
+     "name": "الاسم",
+     "label": "الاسم",
+     "token": "[الاسم]",
+     "hint": "",
+     "required": true
+    },
+    {
+     "name": "الجمهور",
+     "label": "الجمهور",
+     "token": "[الجمهور]",
+     "hint": "",
+     "required": true
+    },
+    {
+     "name": "Egyptian Arabic (warm colloquial)",
+     "label": "Egyptian Arabic (warm colloquial)",
+     "token": "[Egyptian Arabic (warm colloquial)]",
+     "hint": "",
+     "required": true
+    },
+    {
+     "name": "16:9 أو 9:16",
+     "label": "16:9 أو 9:16",
+     "token": "[16:9 أو 9:16]",
+     "hint": "",
+     "required": true
+    }
+   ],
+   "target": "chat",
+   "ui": {
+    "choices": [
+     "lang",
+     "tone",
+     "style"
+    ]
+   }
+  },
+  {
    "id": "SP-12568",
    "slug": "case-studies",
    "url": "https://sparktech.pro/ai_prompts/case-studies/",
@@ -970,7 +1025,7 @@
    "id": "SP-10371",
    "slug": "infographic-biblical-characters-audiences",
    "url": "https://sparktech.pro/ai_prompts/infographic-biblical-characters-audiences/",
-   "modified": "2026-05-03T14:34:13",
+   "modified": "2026-11-23T17:57:51",
    "title_ar": "انفوجرافيك شخصيات واسفار كتابية لاي جمهور",
    "text": "أنت مصمم انفوجرافيك مسيحي كتابي محترف.\n\nالموضوع: [اسم السفر أو الشخصية الكتابية]\nالجمهور: [أطفال / كبار]\n\nالمطلوب:\nأنشئ إنفوجرافيك عربي واحد، احترافي، جذاب بصريًا، دقيق كتابيًا، ومناسب تمامًا للجمهور المحدد.\n\n \n\n## أولاً — تحقق صامت (لا تُظهر هذه المرحلة)\n– استخدم فقط معلومات كتابية موثوقة تمامًا وشائعة القبول.\n– لا تخترع أرقامًا أو تواريخ أو أحداثًا.\n– لا تخلط بين شخصيات بنفس الاسم\n– الآيات يجب أن تكون من ترجمة فان دايك العربية فقط، دون ذكر اسم الترجمة.\n– تحقق من كل آية ومرجعها وتفسيرها\n– راجع الإملاء العربي بدقة: كل الكلمات العربية بلا أخطاء، بلا حروف مقطوعة، بلا نص معكوس\n\n \n\n## ثانياً — الأقسام\n\nإذا كان الموضوع سفرًا كتابيًا، اعرض باختصار: الكاتب | الزمن | الهيكل | المواضيع الرئيسية\nإذا كان الموضوع شخصية كتابية، اعرض باختصار: نبذة | المحطات الرئيسية | موقف مفصلي\n\nثم نظّم التالي في 5 كروت أو أقسام:\n① حقائق وأرقام\n② الهيكل أو المحطات الرئيسية\n③ الأهمية — نقاط قصيرة\n④ معلومة مفاجئة\n⑤ آية محورية + رسالة للقارئ اليوم\n\n \n\n## ثالثًا — قواعد النص\n– كل عبارة ≤5 كلمات | لا فقرات\n– حقائق موثقة فقط | لا تخمين\n– اجعل الكلمات المفتاحية بارزة بصريًا بالحجم أو اللون.\n– التزم دائمًا باتجاه عربي صحيح: من اليمين إلى اليسار RTL.\n– الآيات حصراً من ترجمة فان دايك العربية — لا تذكر اسم الترجمة في التصميم\n\n \n\n## رابعًا — أسلوب التصميم حسب الجمهور\n– إذا كان الجمهور أطفال:\nألوان نابضة بالحياة\nرسومات ودّية\nجو مرح وتعليمي بلا ازدحام\nخط عربي انسيابي وطفولي، كبير ومرح و مناسب للأطفال، قريب من Baloo Bhaijaan\n\n \n\n– إذا كان الجمهور كبارًا:\nتصميم احترافي\nتدرجات داكنة فاخرة\nبطاقات geometric و typography بارزة\nكثافة معلومات عالية\nعربي حديث، هندسي واضح Sans-serif مشابه جدًا لـ Cairo / Almarai\n\n \n\n– دائما:\nتصميم عمودي portrait 3:4 ratio\nلاتجاه دائما: من اليمين إلى اليسار — (fully RTL Direction)\nخلفية احترافية غنية بصريًا | بطاقات | أيقونات معبرة\nحافظ على ترتيب بصري ذكي: عنوان كبير في الأعلى، كروت منظمة، توازن وتنسيق بصري احترافي.\n\n \n\n## سادسًا — الإخراج النهائي\nقدّم الانفوجرافيك كصورة واحدة احترافية متكاملة، دقيقة، وجذابة بصريًا.",
    "topics": [
@@ -982,7 +1037,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [
@@ -1231,7 +1286,7 @@
    "id": "SP-10214",
    "slug": "create-3d-story-image-kids",
    "url": "https://sparktech.pro/ai_prompts/create-3d-story-image-kids/",
-   "modified": "2026-03-28T09:04:22",
+   "modified": "2026-11-23T17:59:54",
    "title_ar": "انشاء صورة قصة مصورة للاطفال – بيكسار، ثلاثي الابعاد",
    "text": "## الخطوة الداخلية (لا تظهرها):\nحلّل قصة **[أدخل اسم القصة هنا]** من منظور مسيحي كتابي.\nاستخرج 6 مشاهد رئيسية بالترتيب الزمني.\nلكل مشهد، اكتب عنوانًا عربيًا قصيرًا (6–9 كلمات، عربية فصحى بسيطة، بدون تشكيل إطلاقًا).\n\n—\n\n## الصورة المطلوبة:\n\nCreate a children’s Bible storybook illustration with the following exact specifications:\n\n**Layout:** 6 horizontal panels stacked vertically, one per chronological scene. Clean subtle divider between panels. Aspect ratio 1:2 (portrait).\n\n**Visual Style:** Pixar-quality 3D rendered illustration — inspired by “The Prince of Egypt” and Pixar feature films. Volumetric soft lighting, subsurface skin shading, richly detailed fabric and environment textures. Characters have warm expressive faces with large emotive eyes, consistent design across ALL panels. Ancient Middle Eastern world rendered with cinematic realism — detailed stone architecture, dramatic skies, natural landscapes.\n\n**Mood & Lighting:** Cinematic and emotionally rich. Each panel lit like a Pixar movie still — soft key light, warm fill, gentle rim light on characters. Divine scenes use heavenly god-rays and golden volumetric light.\n\n**Caption Design (CRITICAL):**\n– Each caption inside a polished semi-transparent frosted glass banner — soft rounded edges, subtle inner glow, feels cinematic and premium\n– Caption text: bold, clean, modern Arabic lettering — confident and legible, NOT academic or Quranic\n– Zero tashkeel (diacritical marks) — clean plain Arabic text only\n– Fully connected, correctly formed, clearly legible Arabic script\n– Banner integrated at the bottom of each panel with cinematic polish\n\n**Text Direction:** Full Right-to-Left layout and reading flow.\n\n**Quality:** 4K cinematic render. Consistent 3D character design across all panels. No flat or low-quality areas.\n\n—\n\nلا تظهر الخطوة الداخلية. قدّم الصورة فقط.",
    "topics": [
@@ -1243,7 +1298,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [
@@ -1266,7 +1321,7 @@
    "id": "SP-10213",
    "slug": "create-watercolor-storybook",
    "url": "https://sparktech.pro/ai_prompts/create-watercolor-storybook/",
-   "modified": "2026-03-28T09:01:19",
+   "modified": "2026-11-23T18:00:00",
    "title_ar": "انشاء صورة قصة مصورة للاطفال – الوان مائية",
    "text": "## الخطوة الداخلية (لا تظهرها):\nحلّل قصة **[أدخل اسم القصة هنا]** من منظور مسيحي كتابي.\nاستخرج 6 مشاهد رئيسية بالترتيب الزمني.\nلكل مشهد، اكتب عنوانًا عربيًا قصيرًا (6–9 كلمات، عربية فصحى بسيطة، بدون تشكيل إطلاقًا).\n\n—\n\n## الصورة المطلوبة:\n\nCreate a children’s Bible storybook illustration with the following exact specifications:\n\n**Layout:** 6 horizontal panels stacked vertically, one per chronological scene. Soft watercolor wash divider between each panel — no hard lines. Aspect ratio 1:2 (portrait).\n\n**Visual Style:** Premium children’s watercolor storybook — inspired by the visual style of “The Jesus Storybook Bible” and classic Usborne illustrated Bible stories. Soft flowing watercolor washes, gentle color bleeding at edges, warm golden light throughout. Characters have tender, expressive faces with consistent design across ALL panels. Ancient Middle Eastern setting — loose but detailed brushwork for landscapes, robes, and architecture.\n\n**Mood & Lighting:** Soft, luminous, and spiritual. Each panel glows with warm ambient light. Divine moments use radiant golden-white light. Emotional moments use soft rose and amber tones. Peaceful scenes use gentle sky blue and sage green.\n\n**Caption Design (CRITICAL):**\n– Each panel caption placed inside a soft hand-painted parchment banner — watercolor-textured edges, no sharp corners, looks like it was painted onto the scene\n– Caption text: clean, elegant, moderately bold Arabic lettering — warm and inviting, NOT stiff or academic\n– Zero tashkeel (diacritical marks) on any word — clean plain Arabic text only\n– Fully connected, correctly formed, clearly legible Arabic script\n– Banner flows naturally as part of the painted scene, not layered on top\n\n**Text Direction:** Full Right-to-Left layout and reading flow.\n\n**Quality:** 4K. Consistent soft painterly style across all panels. No harsh digital edges or flat colors anywhere.\n\n—\n\nلا تظهر الخطوة الداخلية. قدّم الصورة فقط.",
    "topics": [
@@ -1278,7 +1333,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [
@@ -1301,7 +1356,7 @@
    "id": "SP-10210",
    "slug": "create-image-storybook-children",
    "url": "https://sparktech.pro/ai_prompts/create-image-storybook-children/",
-   "modified": "2026-03-28T09:01:30",
+   "modified": "2026-11-23T17:59:47",
    "title_ar": "انشاء صورة قصة مصورة للاطفال – كلاسيكي",
    "text": "## الخطوة الداخلية (لا تظهرها):\nحلّل قصة **[أدخل اسم القصة هنا]** من منظور مسيحي كتابي.\nاستخرج 6 مشاهد رئيسية بالترتيب الزمني.\nلكل مشهد، اكتب عنوانًا عربيًا قصيرًا (6–9 كلمات، عربية فصحى بسيطة، بدون تشكيل إطلاقًا).\n\n—\n\n## الصورة المطلوبة:\n\nCreate a children’s Bible storybook illustration with the following exact specifications:\n\n**Layout:** 6 horizontal panels stacked vertically, one per chronological scene. Bold decorative divider between each panel. Aspect ratio 1:2 (portrait).\n\n**Style:** Classic professional children’s Bible storybook art. Rich warm colors, bold clean outlines. Consistent character design across ALL panels. Authentic ancient Middle Eastern setting — clothing, architecture, and landscapes appropriate to the biblical period.\n\n**Mood & Lighting:** Warm dramatic storytelling light. Each panel carries a distinct emotional tone matching its scene (peaceful, tense, joyful, reverent, etc.).\n\n**Caption Design (CRITICAL — this defines the professional quality):**\n– Each panel has a caption rendered inside a warm parchment-toned scroll banner, with a thin decorative illustrated border (vines, dots, or geometric pattern). The banner must feel hand-crafted and part of the illustration — NOT a plain flat rectangle\n– Caption text style: bold, rounded, friendly Arabic lettering — like a professional illustrated children’s book. NOT academic, NOT Quranic in appearance\n– Zero tashkeel (diacritical marks / harakat) on any Arabic word — clean, plain Arabic text only\n– Text is fully connected, correctly formed, clearly legible Arabic script\n– Banner is positioned at the bottom of each panel, integrated naturally into the scene\n\n**Text Direction:** Full Right-to-Left layout and reading flow across the entire composition.\n\n**Quality:** 4K. Detailed, consistent illustration across all panels. No blurry or low-detail areas.\n\n—\n\nلا تظهر الخطوة الداخلية. قدّم الصورة فقط.",
    "topics": [
@@ -1313,7 +1368,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [
@@ -1393,7 +1448,7 @@
    "id": "SP-10104",
    "slug": "create-visual-mind-map",
    "url": "https://sparktech.pro/ai_prompts/create-visual-mind-map/",
-   "modified": "2026-03-16T03:51:50",
+   "modified": "2026-11-23T17:59:34",
    "title_ar": "انشاء خريطة ذهنية بصرية عن أي موضوع",
    "text": "قم بانشاء صورة خريطة ذهنية باللغة العربية (RTL) حول موضوع [الموضوع] بتنسيق 16:9.\n\nالمتطلبات:\n\n* قسّم الخريطة إلى عناوين رئيسية وفرعية مترابطة منطقياً.\n\n* اقرن كل عقدة بـ استعارة بصرية مناسبة (رمز أو أيقونة معبّرة).\n\n* تحت كل عنوان، أضف “ملخص مكثف”: جملة واحدة قصيرة توضح أهمية هذا العنوان ومكانه في الهيكل العام.\n\n* المنظور: مسيحي كتابي حصراً — استخدم فقط المصطلحات والأسماء الواردة في الكتاب المقدس (لا مصادر خارجية).",
    "topics": [
@@ -1405,7 +1460,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [
@@ -1479,7 +1534,7 @@
    "id": "SP-10035",
    "slug": "infographic-illustration-landmark",
    "url": "https://sparktech.pro/ai_prompts/infographic-illustration-landmark/",
-   "modified": "2026-03-06T08:13:18",
+   "modified": "2026-11-23T17:59:22",
    "title_ar": "صورة انفوجرافيك توضيحي لأحد المعالم",
    "text": "Create a [LANDMARK] infographic image, combining an original photograph of the landmark with blueprint-style technical annotations and diagrams superimposed on an image of “الشيء”. Include the title “العنوان” in the image box in the corner. Add a white chalk sketch showing key structural data, important measurements, material quantities, internal diagrams, load flow arrows, cross sections, floor plans, and important architectural or engineering features. Style: blueprint aesthetic with white line drawings on the photo, technical/architectural annotation style, educational infographic feel, with the real environment visible behind the annotation. All in Arabic Language.",
    "topics": [
@@ -1490,7 +1545,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [
@@ -1604,7 +1659,7 @@
    "id": "SP-10029",
    "slug": "arabic-3d-calligraphy-nano-banana",
    "url": "https://sparktech.pro/ai_prompts/arabic-3d-calligraphy-nano-banana/",
-   "modified": "2026-03-06T07:25:32",
+   "modified": "2026-11-23T17:59:10",
    "title_ar": "كتابة بخط عربي 3D الوان نابضة Nano Banana",
    "text": "خط يدوي عربي أنيق عربي ثلاثي الأبعاد، ألوان متدرجة نابضة بالحياة (أزرق، وردي، أرجواني)، حواف مستديرة ناعمة، خلفية حديثة، فنية، داكنة، إضاءة استوديو، مفصلة للغاية، دقة عالية. تظهر العبارة التالي:\n“العبارة هنا”\n\nاسلوب الكتابة: كل الإملاء دقيق ومتقن، لا توجد كلمات مكررة، وصلات حروف صحيحة. توازن بصري احترافي. جودة فائقة.",
    "topics": [
@@ -1615,7 +1670,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [],
@@ -1630,7 +1685,7 @@
    "id": "SP-10030",
    "slug": "nano-banana-pop-art",
    "url": "https://sparktech.pro/ai_prompts/nano-banana-pop-art/",
-   "modified": "2026-03-06T07:25:25",
+   "modified": "2026-11-23T17:58:56",
    "title_ar": "جدارية – منطقية شعبية Nano Banana",
    "text": "قم بانشاء صورة واقعية للغاية في منطقة شعبية مصرية مع جدارية قديمة مكتوب عليها “العبارة” تفاصيل دقيقة، فائقة الواقعية",
    "topics": [
@@ -1641,7 +1696,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [],
@@ -1656,7 +1711,7 @@
    "id": "SP-10028",
    "slug": "handwriting-nano-banana-board",
    "url": "https://sparktech.pro/ai_prompts/handwriting-nano-banana-board/",
-   "modified": "2026-03-06T07:23:09",
+   "modified": "2026-11-23T17:58:44",
    "title_ar": "كتابة بخط يدوي على سبورة Nano Banana",
    "text": "خط يدوي عربي أنيق يشبه خط النسخ أو الديواني، بأسلوب كاليجرافي حديث، باللون الابيض على خلفية سوداء مكتوب باللغة العربية بدقة:\n“الكلمة او العبارة القصيرة”\n\nاسلوب الكتابة: كل الإملاء دقيق ومتقن، لا توجد كلمات مكررة، وصلات حروف صحيحة. توازن بصري احترافي. جودة فائقة.",
    "topics": [
@@ -1667,7 +1722,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [],
@@ -1682,7 +1737,7 @@
    "id": "SP-10027",
    "slug": "create-infographic-kids-nano-banana",
    "url": "https://sparktech.pro/ai_prompts/create-infographic-kids-nano-banana/",
-   "modified": "2026-03-19T03:30:27",
+   "modified": "2026-11-23T17:58:37",
    "title_ar": "انشاء انفوجرافيك مخصص للأطفال",
    "text": "الخطوة الأولي (خطوة داخلية لا تظهرها): حلّل داخليا [الموضوع/القصة الكتابية] من منظور مسيحي كتابي، واستخرج داخليا 5-7 [مبادئ حياتية وتطبيقية] بصياغة مخصصة للجمهور المستهدف بمصطلحات مسيحية كتابية مناسبة.\n\nالخطوة الثانية (الصورة المطلوبة): بناء على الخطوة الاولى، قم بانشاء صورة مخطط إنفوجرافيك مسيحي كتابي للأطفال، باستخدام اسلوب ثلاثي الأبعاد جذاب للأطفال وألوان نابضة بالحياة، مع تضمين صور ورموز تساعد على الفهم.\n\n[Text Rendering]: Premium design, strict Right-to-Left overall visual flow and composition. All sequences, steps, and reading order MUST progress from right to left. Flawless fully connected Arabic typography, no disconnected or gibberish letters, 4k.”\n\nلا تظهر الخطوة الأولى، قدم فقط الصورة المطلوبة في الخطوة الثانية.",
    "topics": [
@@ -1693,7 +1748,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [
@@ -1716,7 +1771,7 @@
    "id": "SP-10025",
    "slug": "create-infographic-nano-banana",
    "url": "https://sparktech.pro/ai_prompts/create-infographic-nano-banana/",
-   "modified": "2026-03-19T03:28:37",
+   "modified": "2026-11-23T17:58:29",
    "title_ar": "انشاء انفوجرافيك انيق لاي موضوع",
    "text": "**قبل الإنشاء (تحليل داخلي — لا تُظهره)**: حلّل [الموضوع] من منظور مسيحي كتابي حصراً، واستخرج 5-7 مبادئ حياتية وتطبيقية عملية.\n**المطلوب — إنفوجرافيك هيكلي:** بناءً على تحليلك، أنشئ إنفوجرافيك بالعربية وفق المواصفات التالية:\n\n– **الاتجاه:** RTL | الخطوط: Cairo أو Almarai\n– **التخطيط:** اختر الأنسب للموضوع — Timeline / Map / Diagram\n– **النصوص:** كلمات مختارة بدقة، مكثّفة وقوية (Punchy Insights) — لا تكرار، لا حشو، كل كلمة تحمل وزنًا\n– **التصميم:** مساحات بيضاء واسعة + ألوان تظليل كلاسيكية هادئة\n– **الختام:** قسم “نصيحة” مركّز يضيف قيمة عملية إضافي\n– **الجودة:** دقة لغوية تامة وسلامة إملائية ونحوي\n– **قدّم الإنفوجرافيك فقط — لا تُظهر مرحلة التحليل.**",
    "topics": [
@@ -1728,7 +1783,7 @@
    ],
    "platforms": [
     "chatgpt",
-    "claude",
+    "flow",
     "gemini"
    ],
    "inputs": [
