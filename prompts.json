@@ -20,12 +20,12 @@
     {
      "slug": "ministry-groups",
      "name_ar": "الاجتماعات الفرعية",
-     "count": 35
+     "count": 36
     },
     {
      "slug": "kids-ministry",
      "name_ar": "خدمة الطفل",
-     "count": 34
+     "count": 35
     }
    ]
   },
@@ -37,7 +37,7 @@
     {
      "slug": "management",
      "name_ar": "إداريات",
-     "count": 37
+     "count": 38
     },
     {
      "slug": "productivity",
@@ -556,6 +556,43 @@
   "notebooklm.google.com"
  ],
  "prompts": [
+  {
+   "id": "SP-13273",
+   "slug": "convert-lesson-to-interactive-website",
+   "url": "https://sparktech.pro/ai_prompts/convert-lesson-to-interactive-website/",
+   "modified": "2026-11-25T23:05:43",
+   "title_ar": "تحويل ملف قصة او درس الى موقع تفاعلي",
+   "text": "الجمهور: [اطفال كنسيين في عمر ٨-١٠ سنوات]\nبصفتك خبير تعلم تفاعلي ومطور ويب، حوّل المادة المرفقة إلى موقع عربي تفاعلي (ملف HTML واحد، RTL، متجاوب) بمنظور مسيحي كتابي محوره المسيح، دون تخويف أو تخجيل.\n\nيتضمن:\n– شرح مبسط ببطاقات وأيقونات SVG.\n– 3 محاكاة متنوعة على الأقل (سحب وإفلات، خط زمني، ترتيب، مطابقة).\n– بطاقات مراجعة تُقلب، مع «عرفتها/أراجعها».\n– أسئلة متدرجة متنوعة، وتغذية راجعة تشرح الخطأ وتحيل لموضعه في المادة.\n– اختبار نهائي: الدرجة، رسم لأداء كل موضوع، وروابط لما يحتاج مراجعة.\n\n* اعتمد على المادة فقط؛ لا تضف معلومة أو آية غير موثقة. أي آية تُكتب بنص فاندايك مع رابط بهذا القالب الحرفي فقط: https://www.bible.com/ar/bible/14/USFM.CH.V (مثال يوحنا 3:16: https://www.bible.com/ar/bible/14/JHN.3.16)، وإن لم تتأكد من رمز السفر الثلاثي (USFM) فاكتب الشاهد نصًا بلا رابط.\n\n* التصميم: أنيق وغني بصريًا، ألوان وخطوط تناسب العمر، حركة ناعمة، فاتح/داكن، بلا localStorage.\n\n* الإخراج: افتح الموقع مباشرة في Canvas للمعاينة التفاعلية، ولا تعرضه ككود في المحادثة.",
+   "topics": [
+    "management",
+    "ministry-groups",
+    "kids-ministry"
+   ],
+   "domains": [
+    "ministry-work"
+   ],
+   "platforms": [
+    "gemini"
+   ],
+   "inputs": [
+    {
+     "name": "اطفال كنسيين في عمر ٨-١٠ سنوات",
+     "label": "اطفال كنسيين في عمر ٨-١٠ سنوات",
+     "token": "[اطفال كنسيين في عمر ٨-١٠ سنوات]",
+     "hint": "",
+     "required": true
+    }
+   ],
+   "target": "chat",
+   "ui": {
+    "choices": [
+     "lang",
+     "tone",
+     "style"
+    ]
+   },
+   "preferredSite": "gemini"
+  },
   {
    "id": "SP-13227",
    "slug": "video-character-creation-flow",

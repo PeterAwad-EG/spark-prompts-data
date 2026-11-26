@@ -1,11 +1,11 @@
 {
- "last_successful_run": "2026-11-24T09:59:03Z",
- "prompts": 175,
+ "last_successful_run": "2026-11-26T08:21:02Z",
+ "prompts": 176,
  "prompts_json_changed": true,
  "summary": [
-  "Prompts: 175",
-  "Changed IDs: SP-10025 (create-infographic-nano-banana: modified, platforms), SP-10027 (create-infographic-kids-nano-banana: modified, platforms), SP-10028 (handwriting-nano-banana-board: modified, platforms), SP-10029 (arabic-3d-calligraphy-nano-banana: modified, platforms), SP-10030 (nano-banana-pop-art: modified, platforms), SP-10035 (infographic-illustration-landmark: modified, platforms), SP-10104 (create-visual-mind-map: modified, platforms), SP-10210 (create-image-storybook-children: modified, platforms), SP-10213 (create-watercolor-storybook: modified, platforms), SP-10214 (create-3d-story-image-kids: modified, platforms), SP-10371 (infographic-biblical-characters-audiences: modified, platforms)",
-  "Added IDs: SP-13227",
+  "Prompts: 176",
+  "Changed IDs: none",
+  "Added IDs: SP-13273",
   "Removed IDs: none",
   "Config changed: categories",
   "Stale overrides: none",
@@ -13,5 +13,5 @@
   "Unknown platform keys: flow (video-character-creation-flow, infographic-biblical-characters-audiences, create-3d-story-image-kids, create-watercolor-storybook, create-image-storybook-children, create-visual-mind-map, infographic-illustration-landmark, arabic-3d-calligraphy-nano-banana, nano-banana-pop-art, handwriting-nano-banana-board, create-infographic-kids-nano-banana, create-infographic-nano-banana)",
   "Warnings: none"
  ],
- "run": "https://github.com/PeterAwad-EG/spark-prompts-data/actions/runs/45369533021"
+ "run": "https://github.com/PeterAwad-EG/spark-prompts-data/actions/runs/45781786366"
 }
