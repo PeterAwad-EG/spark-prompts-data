@@ -1,11 +1,11 @@
 {
- "last_successful_run": "2026-11-26T08:21:02Z",
- "prompts": 176,
+ "last_successful_run": "2026-12-05T07:48:44Z",
+ "prompts": 179,
  "prompts_json_changed": true,
  "summary": [
-  "Prompts: 176",
+  "Prompts: 179",
   "Changed IDs: none",
-  "Added IDs: SP-13273",
+  "Added IDs: SP-13382, SP-13384, SP-13387",
   "Removed IDs: none",
   "Config changed: categories",
   "Stale overrides: none",
@@ -13,5 +13,5 @@
   "Unknown platform keys: flow (video-character-creation-flow, infographic-biblical-characters-audiences, create-3d-story-image-kids, create-watercolor-storybook, create-image-storybook-children, create-visual-mind-map, infographic-illustration-landmark, arabic-3d-calligraphy-nano-banana, nano-banana-pop-art, handwriting-nano-banana-board, create-infographic-kids-nano-banana, create-infographic-nano-banana)",
   "Warnings: none"
  ],
- "run": "https://github.com/PeterAwad-EG/spark-prompts-data/actions/runs/45781786366"
+ "run": "https://github.com/PeterAwad-EG/spark-prompts-data/actions/runs/47495637321"
 }
